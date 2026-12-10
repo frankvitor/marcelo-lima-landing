@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "@msl/base/theme.css";
+
+/* O Tailwind precisa ler as classes dos componentes compartilhados. */
+@source "../../../packages/base";
