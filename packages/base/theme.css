@@ -1,0 +1,82 @@
+/*
+ * Tema visual compartilhado pelos dois sites (cores do logo MSL e dos slides).
+ * Troque aqui para mudar Mentoria e Assessoria de uma vez.
+ */
+@theme {
+  --color-navy-950: #020f24;
+  --color-navy-900: #04193a;
+  --color-navy-800: #0b2a5c;
+  --color-navy-700: #163b78;
+  --color-gold-300: #f1d08f;
+  --color-gold-400: #e6b85c;
+  --color-gold-500: #cf9d3e;
+  --color-mist: #c9d4e8;
+  --color-coral: #ff8a75;
+  --color-mint: #7fd6a8;
+
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: var(--color-navy-900);
+  color: var(--color-mist);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(100deg, #f1d08f 0%, #e6b85c 45%, #cf9d3e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #e6b85c, transparent);
+}
+
+.bg-hero {
+  background:
+    radial-gradient(60% 55% at 90% 0%, rgba(22, 59, 120, 0.8), transparent 70%),
+    radial-gradient(50% 45% at 0% 100%, rgba(11, 42, 92, 0.95), transparent 70%),
+    radial-gradient(35% 25% at 100% 100%, rgba(230, 184, 92, 0.14), transparent 70%),
+    #020f24;
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(201, 212, 232, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201, 212, 232, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(70% 60% at 50% 40%, #000 30%, transparent 80%);
+}
+
+.glow-gold {
+  box-shadow:
+    0 0 0 1px rgba(230, 184, 92, 0.45),
+    0 30px 80px -20px rgba(230, 184, 92, 0.25);
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* números alinhados (Playfair usa algarismos "antigos" por padrão) */
+.font-serif {
+  font-variant-numeric: lining-nums;
+}
+
+@keyframes pulso {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.pulso {
+  animation: pulso 1.8s ease-in-out infinite;
+}
